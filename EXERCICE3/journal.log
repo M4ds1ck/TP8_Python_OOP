@@ -1,0 +1,5 @@
+[2025-12-06 23:27:02.021611] Début du traitement du fichier operations.csv
+[2025-12-06 23:27:02.021859] Ligne traitée : ['operation1', 'valeur1']
+[2025-12-06 23:27:02.022407] Ligne traitée : ['operation2', 'valeur2']
+[2025-12-06 23:27:02.022876] Ligne traitée : ['operation3', 'valeur3']
+[2025-12-06 23:27:02.023172] Fin du traitement du fichier operations.csv

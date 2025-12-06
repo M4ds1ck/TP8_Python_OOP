@@ -1,0 +1,6 @@
+[2025-12-06 23:31:47.633674] Connexion à Serveur X établie.
+[2025-12-06 23:31:47.633879] Tâche effectuée sur Serveur X
+[2025-12-06 23:31:47.633959] Déconnexion de Serveur X.
+[2025-12-06 23:31:47.655112] Connexion à Base Y établie.
+[2025-12-06 23:31:47.655214] Erreur détectée : RuntimeError — Erreur de traitement
+[2025-12-06 23:31:47.655267] Déconnexion de Base Y.

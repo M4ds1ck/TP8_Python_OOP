@@ -1,0 +1,8 @@
+[2025-12-06 23:35:56.961280] Début du traitement du fichier operations.csv
+[2025-12-06 23:35:56.961648] Ligne traitée (1): ['operation', 'value']
+[2025-12-06 23:35:56.965865] Ligne traitée (2): ['add', '10']
+[2025-12-06 23:35:56.967058] Ligne traitée (3): ['subtract', '5']
+[2025-12-06 23:35:56.968111] Ligne traitée (4): ['multiply', '3']
+[2025-12-06 23:35:56.969377] Ligne traitée (5): ['divide', '2']
+[2025-12-06 23:35:56.969559] Erreur traitement ligne 6: Opération inconnue: unknown
+[2025-12-06 23:35:56.969748] Fin du traitement du fichier operations.csv
